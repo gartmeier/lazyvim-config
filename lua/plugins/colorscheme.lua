@@ -53,14 +53,16 @@ return {
     },
   },
 
+  { "scottmckendry/cyberdream.nvim" },
   { "rebelot/kanagawa.nvim" },
+  { "rose-pine/neovim", name = "rose-pine" },
   { "nyoom-engineering/oxocarbon.nvim" },
   { "folke/tokyonight.nvim", lazy = false },
 
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "catppuccin",
+      colorscheme = "catppuccin-mocha",
     },
   },
 }
